@@ -1,0 +1,11 @@
+.hljs .hljs-vue-directive {
+    color: #fb315f;
+}
+
+.hljs .hljs-vue-shorthand {
+    color: #66d9ef;
+}
+
+.hljs .hljs-vue-interpolation {
+    color: #fd971f;
+}
