@@ -15,7 +15,7 @@ you can modify the file code-highlight.css to customize the color.
 Clone this repository or download the `vue.js` file directly.
 
 ```bash
-git clone https://github.com/pape2016/highlightjs-vue.git
+git clone https://github.com/pape2016/highlightjs-sfc-vue.git
 ```
 
 ### 2 Register with Highlight.js
